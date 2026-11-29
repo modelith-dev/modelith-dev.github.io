@@ -1,0 +1,17 @@
+{
+  "key": "44605788479-1",
+  "runId": 44605788479,
+  "attempt": 1,
+  "repository": "modelith/modelith",
+  "branch": "test/ci-reports-verify",
+  "sha": "7dbcbcb96a3b0a910e1c62e0a17619a2ee02c049",
+  "pr": 306,
+  "event": "pull_request",
+  "startedAt": "2026-11-19T20:09:45Z",
+  "publishedAt": "2026-11-19T20:18:05Z",
+  "bytes": 67013347,
+  "pages": [
+    "e2e/index.html",
+    "requirements.html"
+  ]
+}

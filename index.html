@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>Modelith CI test results</title>
+<style>
+:root { color-scheme: light dark; }
+body { font-family: system-ui, sans-serif; line-height: 1.6; margin: 2rem auto; max-width: 64rem; padding: 0 1rem; }
+table { border-collapse: collapse; width: 100%; }
+th, td { border-bottom: 1px solid color-mix(in srgb, currentColor 25%, transparent); padding: 0.4rem 0.6rem; text-align: left; vertical-align: top; }
+td code { overflow-wrap: anywhere; }
+footer { font-size: 0.875rem; margin-top: 3rem; opacity: 0.8; }
+</style>
+</head>
+<body>
+<h1>Modelith CI test results</h1>
+<p>This site stores the test result pages (Playwright HTML reports and traces) of <strong>failed CI runs</strong> of
+<a href="https://github.com/modelith/modelith">Modelith</a>, so that contributors can look at screenshots and replay what the tests did.
+It is <strong>not the Modelith app and not its manual</strong>. The app is at <a href="https://modelith.github.io/modelith/">modelith.github.io/modelith</a>
+and the manual is at <a href="https://modelith.github.io/">modelith.github.io</a>.</p>
+<p>The pages under <code>runs/</code> are generated from the contents of pull requests, including ones from forks. Treat them as untrusted:
+they are kept on this separate site so that they cannot reach anything you have stored in the app. Do not enter personal or confidential information on them.</p>
+<p>Only the latest 10 runs are kept. Older ones are deleted automatically, so links to them stop working.</p>
+<h2>Stored runs</h2>
+<table>
+<thead><tr><th>Started</th><th>Branch</th><th>PR</th><th>Commit</th><th>CI run</th><th>Results</th></tr></thead>
+<tbody>
+<tr><td>2026-11-29 16:36 UTC</td><td><code>feat/usage-remaining-counters</code></td><td><a href="https://github.com/modelith/modelith/pull/390">#390</a></td><td><a href="https://github.com/modelith/modelith/commit/0137677c717f9f2bb4a56b392b82f454eecd7699"><code>0137677</code></a></td><td><a href="https://github.com/modelith/modelith/actions/runs/46284970943/attempts/1">46284970943 (attempt 1)</a></td><td><a href="runs/46284970943-1/report/e2e/index.html">Playwright report</a> · <a href="runs/46284970943-1/report/requirements.html">Requirements table</a></td></tr>
+<tr><td>2026-11-26 12:50 UTC</td><td><code>chore/release-v0.2.0</code></td><td><a href="https://github.com/modelith/modelith/pull/363">#363</a></td><td><a href="https://github.com/modelith/modelith/commit/ad6be43afaeb26edc7cedc542664ee16244acfff"><code>ad6be43</code></a></td><td><a href="https://github.com/modelith/modelith/actions/runs/45823490918/attempts/1">45823490918 (attempt 1)</a></td><td><a href="runs/45823490918-1/report/e2e/index.html">Playwright report</a> · <a href="runs/45823490918-1/report/requirements.html">Requirements table</a></td></tr>
+<tr><td>2026-11-21 13:58 UTC</td><td><code>dev</code></td><td>—</td><td><a href="https://github.com/modelith/modelith/commit/3706fdccc1b315f72eadbb2d57b32abbeb7c8701"><code>3706fdc</code></a></td><td><a href="https://github.com/modelith/modelith/actions/runs/44911491105/attempts/1">44911491105 (attempt 1)</a></td><td><a href="runs/44911491105-1/report/e2e/index.html">Playwright report</a> · <a href="runs/44911491105-1/report/requirements.html">Requirements table</a></td></tr>
+<tr><td>2026-11-19 20:09 UTC</td><td><code>test/ci-reports-verify</code></td><td><a href="https://github.com/modelith/modelith/pull/306">#306</a></td><td><a href="https://github.com/modelith/modelith/commit/7dbcbcb96a3b0a910e1c62e0a17619a2ee02c049"><code>7dbcbcb</code></a></td><td><a href="https://github.com/modelith/modelith/actions/runs/44605788479/attempts/1">44605788479 (attempt 1)</a></td><td><a href="runs/44605788479-1/report/e2e/index.html">Playwright report</a> · <a href="runs/44605788479-1/report/requirements.html">Requirements table</a></td></tr>
+</tbody>
+</table>
+<footer>
+<p>This site is written by a CI workflow of <a href="https://github.com/modelith/modelith">modelith/modelith</a>. See that repository for the source code and its license.</p>
+<p>SysML® and OMG® are registered trademarks, and KerML™ is a trademark, of Object Management Group, Inc.
+Modelith is an independent project. It is not affiliated with or endorsed by OMG.</p>
+</footer>
+</body>
+</html>

@@ -1,0 +1,17 @@
+{
+  "key": "45823490918-1",
+  "runId": 45823490918,
+  "attempt": 1,
+  "repository": "modelith/modelith",
+  "branch": "chore/release-v0.2.0",
+  "sha": "ad6be43afaeb26edc7cedc542664ee16244acfff",
+  "pr": 363,
+  "event": "pull_request",
+  "startedAt": "2026-11-26T12:50:56Z",
+  "publishedAt": "2026-11-26T12:58:51Z",
+  "bytes": 77871631,
+  "pages": [
+    "e2e/index.html",
+    "requirements.html"
+  ]
+}

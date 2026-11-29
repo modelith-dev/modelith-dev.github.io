@@ -1,0 +1,17 @@
+{
+  "key": "46284970943-1",
+  "runId": 46284970943,
+  "attempt": 1,
+  "repository": "modelith/modelith",
+  "branch": "feat/usage-remaining-counters",
+  "sha": "0137677c717f9f2bb4a56b392b82f454eecd7699",
+  "pr": 390,
+  "event": "pull_request",
+  "startedAt": "2026-11-29T16:36:30Z",
+  "publishedAt": "2026-11-29T16:45:30Z",
+  "bytes": 69654218,
+  "pages": [
+    "e2e/index.html",
+    "requirements.html"
+  ]
+}

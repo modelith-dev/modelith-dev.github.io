@@ -1,0 +1,17 @@
+{
+  "key": "44911491105-1",
+  "runId": 44911491105,
+  "attempt": 1,
+  "repository": "modelith/modelith",
+  "branch": "dev",
+  "sha": "3706fdccc1b315f72eadbb2d57b32abbeb7c8701",
+  "pr": null,
+  "event": "push",
+  "startedAt": "2026-11-21T13:58:19Z",
+  "publishedAt": "2026-11-21T14:06:12Z",
+  "bytes": 67739703,
+  "pages": [
+    "e2e/index.html",
+    "requirements.html"
+  ]
+}
